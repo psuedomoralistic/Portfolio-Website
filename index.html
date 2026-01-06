@@ -1,57 +1,377 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JC Cheng | IT Project Manager</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #ffffff;
-            color: #000000;
-        }
-        .mono {
-            font-family: 'IBM+Plex+Mono', monospace;
-        }
-        ::selection {
-            background-color: #000000;
-            color: #ffffff;
-        }
-        /* Custom scrollbar */
-        ::-webkit-scrollbar {
-            width: 4px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #ffffff;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #000000;
-        }
-        .fade-in {
-            animation: fadeIn 1s ease-out;
-        }
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-    </style>
-<script type="importmap">
-{
-  "imports": {
-    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
-    "react": "https://esm.sh/react@^19.2.3",
-    "react/": "https://esm.sh/react@^19.2.3/",
-    "@google/genai": "https://esm.sh/@google/genai@^1.34.0"
-  }
-}
-</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jen-Chuan (JC) Cheng | IT Project Manager</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
 </head>
+
 <body class="antialiased">
-    <div id="root"></div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <h1>Jen-Chuan (JC) Cheng</h1>
+        <span>IT Project Manager</span>
+      </div>
+      <div class="nav-links">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-image">
+        <img
+          src="Assets/hero_image.jpg"
+          alt="Jen-Chuan (JC) Cheng"
+        />
+      </div>
+
+      <div class="hero-content">
+        <p class="mono location">Based in Taoyuan, Taiwan</p>
+
+        <h2 class="hero-headline">
+          Delivering business value through
+          <strong>scalable IT systems</strong>
+          and <em>data-driven insights</em>.
+        </h2>
+
+        <div class="hero-contact">
+          <div>
+            <span>Email</span>
+            <a href="mailto:chengjenchuan@gmail.com">chengjenchuan@gmail.com</a>
+          </div>
+          <div>
+            <span>Phone</span>
+            <span class="value">(+886) 905007757</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Overview -->
+    <section class="section">
+      <div class="section-inner">
+        <aside class="section-label">Overview</aside>
+        <div class="section-content">
+          <p class="lead">
+            IT Project Manager with hands-on ownership of CRM, analytics, and digital platform initiatives in enterprise environments. Experienced in leading end-to-end system rollouts, API integrations, reporting platform migrations, and cross-functional delivery across IT, operations, vendors, and business teams. Proven ability to translate business requirements into executable technical plans, govern delivery through SIT/UAT and release cycles, and improve service reliability through process and SOP optimization. Background spans FMCG, SaaS, and data-driven platforms.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <div class="section-inner">
+        <aside class="section-label">Experience &amp; Portfolio</aside>
+        <div class="section-content">
+
+          <article class="experience">
+            <!-- <header>
+              <div>
+                <h3>L'Oréal Taiwan</h3>
+                <p>Assistant IT Project Manager</p>
+              </div>
+              <div class="experience-meta">
+                <span class="mono">Aug. 2024 – Sept. 2025</span>
+                <span>Taipei</span>
+              </div>
+            </header> -->
+            <header class="experience-header">
+              <div class="experience-left">
+                <h3>L'Oréal Taiwan</h3>
+                <p class="role">Management Trainee - Assistant IT Project Manager</p>
+              </div>
+
+              <div class="experience-right">
+                <span class="experience-date">Aug. 2024 – Sept. 2025</span>
+                <span class="experience-location">Taipei</span>
+              </div>
+            </header>
+
+
+            <ul>
+              <li>Led end-to-end rollout of VIP membership platform migration from batch file sync to real-time API integration with the CRM system, improving data accuracy for 100,000+ users.</li>
+              <li>Acted as Business Process Owner for CRM and digital service incidents (80+ tickets/month), owning prioritization and resolution across IT and vendors.</li>
+              <li>Defined and implemented updated SOPs and escalation workflows, reducing average incident resolution time by 25%.</li>
+              <li>Coordinated system delivery activities including requirement intake, functional specification alignment, SIT/UAT planning, and release readiness.</li>
+              <li>Co-managed the migration of legacy reporting to Power BI self-service platform, consolidating 16+ reports and reducing manual effort by 60%.</li>
+            </ul>
+
+            <div class="media-grid">
+              <figure>
+                <img
+                  src="Assets/kiehls_website.png"
+                  alt="CRM System Architecture"
+                />
+                <figcaption>CRM System Architecture</figcaption>
+              </figure>
+            </div>
+
+            <a href="#" class="button">VIP Platform Migration Case Study</a>
+          </article>
+
+          <article class="experience">
+            <!-- <header>
+              <div>
+                <h3>L'Oréal Taiwan</h3>
+                <p>IT Intern - Power BI &amp; Data Analytics Specialist</p>
+              </div>
+              <div class="experience-meta">
+                <span class="mono">June 2023 – Apr. 2024</span>
+                <span>Taipei</span>
+              </div>
+            </header> -->
+            <header class="experience-header">
+              <div class="experience-left">
+                <h3>L'Oréal Taiwan</h3>
+                <p class="role">IT Intern - Power BI &amp; Data Analytics Specialist</p>
+              </div>
+
+              <div class="experience-right">
+                <span class="experience-date">June 2023 – Apr. 2024</span>
+                <span class="experience-location">Taipei</span>
+              </div>
+            </header>
+
+            <ul>
+              <li>Built and automated self-service Power BI dashboards using SQL, Python ETL pipelines, and cloud migration.</li>
+              <li>Reduced maintenance effort by 35% and improved expected project delivery speed by 75%.</li>
+            </ul>
+
+            <div class="media-grid">
+              <figure>
+                <img
+                  src="Assets/O+O_dashboard.png"
+                  alt="Power BI Dashboard Preview"
+                />
+                <figcaption>Power BI Dashboard Preview</figcaption>
+              </figure>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Early Career -->
+    <section class="section" id="early-career">
+      <div class="section-inner">
+        <div class="section-label">Early Career</div>
+
+        <div class="early-career-grid">
+          <!-- Tomofun -->
+          <div class="early-career-item">
+            <span class="early-date mono">March 2023 – June 2023</span>
+            <h3>Tomofun Inc.</h3>
+            <p class="role">Product Management Intern</p>
+            <ul>
+              <li>Conducted user research across 15+ global markets, driving a 20% increase in customer follow-ups.</li>
+              <li>Optimized growth strategies through UI/UX testing, boosting subscription and retention rates by 5%.</li>
+            </ul>
+          </div>
+
+          <!-- MoBagel -->
+          <div class="early-career-item">
+            <span class="early-date mono">June 2022 – Jan. 2023</span>
+            <h3>MoBagel Inc.</h3>
+            <p class="role">AI Data Analyst Intern</p>
+            <ul>
+              <li>Produced a global data science consulting report using Gartner’s IT research, increasing industry-academia collaboration by 20%.</li>
+              <li>Ranked in the top 10% globally in a Kaggle challenge using EDA, model development, and hyper-parameter tuning.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="section-inner">
+        <aside class="section-label">Selected Projects</aside>
+        <div class="section-content">
+
+          <article class="project">
+            <header>
+              <h3>Data Station Enterprise Data Competition</h3>
+              <span class="mono">Aug. 2022 – Oct. 2022</span>
+            </header>
+            <span class="badge">1st Place</span>
+            <ul>
+              <li>Built chatbot to optimize customer segmentation; increased foot traffic by 20% and reduced call center costs by 25%.</li>
+            </ul>
+
+            <div class="media-grid">
+            <figure>
+              <img
+                src="Assets/datastation.JPG"
+                alt="Award Winning Chatbot UI"
+              />
+              <figcaption>Award Winning Chatbot UI</figcaption>
+            </figure>
+            </div>
+
+            <a href="#" class="button">Project Presentation Slides</a>
+          </article>
+
+          <article class="project">
+            <header>
+              <h3>NYCU Global Digital Service &amp; Innovation Competition</h3>
+              <span class="mono">July 2021</span>
+            </header>
+            <span class="badge">Spring Foundation Innovation Award</span>
+            <ul>
+              <li>Led a 5-member team to design hospital patient allocation chatbot across 30+ sites, improving efficiency by 50%.</li>
+            </ul>
+
+            <div class="media-video">
+              <!-- <img
+                src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=800&auto=format&fit=crop"
+                alt="Healthcare Solution Blueprint"
+              /> -->
+              <video src="Assets/T17_Line Ward.mp4"
+              controls
+              playsinline
+              preload="metadata">
+              </video>
+              
+              <!-- <figcaption>Healthcare Solution Blueprint</figcaption> -->
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="section-inner">
+        <aside class="section-label">Expertise &amp; Tools</aside>
+        <div class="section-content">
+
+          <h4>Core Competencies</h4>
+          <ul class="tag-list">
+            <li>IT Project Management</li>
+            <li>Technical Program Delivery</li>
+            <li>Business Process Ownership</li>
+            <li>CRM</li>
+            <li>API</li>
+            <li>Data Flow Design</li>
+          </ul>
+
+          <div class="columns">
+            <div>
+              <h4>Technical Stack</h4>
+              <p class="mono">
+                Power BI · SQL · Python · ServiceNow · Jira · Confluence · Postman · Azure · GCP · HTML/CSS/JS · Figma
+              </p>
+            </div>
+            <div>
+              <h4>Languages</h4>
+              <ul>
+                <li>English (Native)</li>
+                <li>Mandarin Chinese (Native)</li>
+                <li>Tagalog (Native)</li>
+                <li>French (Beginner)</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section">
+      <div class="section-inner">
+        <aside class="section-label">Education</aside>
+        <div class="section-content">
+
+          <div class="education">
+            <div>
+              <h3>National Tsing Hua University</h3>
+              <p>International MBA, IT, Innovation &amp; Entrepreneurship</p>
+            </div>
+            <div class="mono">
+              Sep. 2022 – June 2024<br />
+              Hsinchu, Taiwan
+            </div>
+          </div>
+
+          <div class="education">
+            <div>
+              <h3>National Tsing Hua University</h3>
+              <p>B.Sc., Double Specialty Program of Management and Technology</p>
+            </div>
+            <div class="mono">
+              Sep. 2017 – June 2021<br />
+              Hsinchu, Taiwan
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer">
+    <div class="footer-inner">
+
+      <div class="footer-main">
+        <h2>Ready to scale?</h2>
+        <a href="mailto:chengjenchuan@gmail.com" class="footer-email">
+          chengjenchuan@gmail.com
+        </a>
+        <p>
+          Currently exploring opportunities to leverage CRM expertise and technical program delivery in global environments. Based in Taoyuan, Taiwan, open to remote &amp; hybrid roles.
+        </p>
+      </div>
+
+      <div class="footer-side">
+        <h4>Interests</h4>
+        <ul>
+          <li>Open-source software</li>
+          <li>Web design</li>
+          <li>Dance</li>
+          <li>Photography</li>
+          <li>Guitar</li>
+          <li>Volunteering</li>
+          <li>Travel</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p class="mono">© 2026 JC CHENG. ALL RIGHTS RESERVED.</p>
+      <span>VERSION 3.0 // PORTFOLIO MODE</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
