@@ -820,3 +820,4 @@ figure:hover figcaption {
 .footer {
   padding-left: clamp(24px, 6vw, 96px);
   padding-right: clamp(24px, 6vw, 96px);
+}
